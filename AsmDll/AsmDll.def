@@ -1,0 +1,3 @@
+LIBRARY AsmDll
+EXPORTS
+    Distance3D
