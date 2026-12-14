@@ -1,0 +1,26 @@
+# Visual Studio
+.vs/
+*.user
+
+# Wyniki kompilacji
+bin/
+x64/
+Debug/
+Release/
+*.obj
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.iobj
+*.ipdb
+*.pch
+*.ipch
+*.tlog
+*.log
+*.recipe
+*.res
+
+# Inne
+*.bak
+wyniki.csv
