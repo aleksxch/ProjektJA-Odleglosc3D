@@ -1,6 +1,8 @@
 # Odległość euklidesowa w 3D: C++ kontra asembler x64
 
-Projekt z przedmiotu Języki Asemblerowe. Autorka: Aleksandra Chodyra.
+Projekt z przedmiotu Języki Asemblerowe.
+
+Autor: Aleksandra Chodyra.
 
 Aplikacja okienkowa (Win32) liczy odległość euklidesową między dużą liczbą par punktów w przestrzeni 3D i porównuje czas działania dwóch bibliotek DLL o identycznej funkcji `Distance3D`:
 
