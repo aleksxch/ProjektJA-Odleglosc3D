@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="AsmDll/AsmDll.vcxproj" Id="17a2a119-b9b6-4a5e-9589-987976c966f6" />
+  <Project Path="CppDll/CppDll.vcxproj" Id="a93de74f-04da-403c-bca2-57cb451e4425" />
+  <Project Path="GUI/GUI.vcxproj" Id="73bff0c7-1455-4c7c-9692-ce2c061ac59a" />
+</Solution>
